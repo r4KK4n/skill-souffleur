@@ -1,5 +1,7 @@
 # skill-souffleur
 
+> **Paused.** Work on Souffleur has stopped for now. In daily use it did not work the way it was meant to: a skill loaded again after compaction did not mean the model followed it. Issues and pull requests stay open but get no answer until work resumes. Version 0.4.0 is the last release.
+
 Keeps the skills a Claude Code session needs loaded across compaction and resume.
 
 It is for people who rely on a few long skills (a writing guide, a design checklist, a rule set) in long sessions. Claude Code cuts a skill's text during compaction, and after a resume plus compaction it does not bring the text back. The model then works without rules it followed an hour earlier, and Claude Code does not say so. Souffleur keeps a ledger of the skills a session has loaded, notices when one is cut or dropped, and asks the model to load it again when the current task needs it. [docs/background.md](docs/background.md) has the measurements and the upstream reports.
